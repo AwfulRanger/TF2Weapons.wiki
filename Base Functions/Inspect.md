@@ -1,0 +1,3 @@
+### ```SWEP:Inspect()```
+
+Weapon inspection

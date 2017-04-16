@@ -1,0 +1,3 @@
+### ```SWEP:Idle()```
+
+Weapon idle

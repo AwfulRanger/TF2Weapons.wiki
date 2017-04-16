@@ -1,4 +1,4 @@
-# SWEP:SetVariables()
+### ```SWEP:SetVariables()```
 
 If you've got any variables that should be able to have different types, define them here.
 

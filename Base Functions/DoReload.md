@@ -1,0 +1,3 @@
+### ```SWEP:DoReload()```
+
+Weapon reloading
